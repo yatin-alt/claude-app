@@ -1,0 +1,11 @@
+# Python
+__pycache__/
+*.py[cod]
+.coverage
+.pytest_cache/
+
+# Generated design-system output (created by ui-ux-pro-max --persist)
+/design-system/
+
+# OS / editor
+.DS_Store
